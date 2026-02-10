@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "PracticePocket",
+  "version": "0.2.0",
+  "description": "Save practice problems from LeetCode and Codeforces, reflect, and review gaps.",
+  "action": {
+    "default_title": "PracticePocket",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": ["https://generativelanguage.googleapis.com/*"]
+}

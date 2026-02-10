@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PracticePocket Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header>
+        <div>
+          <div class="title">PracticePocket Dashboard</div>
+          <div class="subtitle">Edit entries, manage tags, and focus weak topics.</div>
+        </div>
+        <div class="header-actions">
+          <button id="refresh" class="ghost">Refresh</button>
+          <button id="exportCsv" class="ghost">Export CSV</button>
+        </div>
+      </header>
+
+      <section class="summary">
+        <div class="summary-card">
+          <div class="summary-label">Total entries</div>
+          <div id="totalCount" class="summary-value">0</div>
+        </div>
+        <div class="summary-card">
+          <div class="summary-label">With solutions</div>
+          <div id="solvedCount" class="summary-value">0</div>
+        </div>
+        <div class="summary-card">
+          <div class="summary-label">Missing solutions</div>
+          <div id="missingCount" class="summary-value">0</div>
+        </div>
+      </section>
+
+      <section class="filters card">
+        <input id="search" type="search" placeholder="Search by title or URL" />
+        <select id="tagFilter">
+          <option value="">All tags</option>
+        </select>
+        <button id="clear" class="ghost">Clear filters</button>
+      </section>
+
+      <section class="card">
+        <div class="section-title">Custom Tags</div>
+        <div class="tag-controls">
+          <input id="customTagInput" type="text" placeholder="Add a custom tag" />
+          <button id="addCustomTag" class="ghost">Add tag</button>
+        </div>
+        <div id="customTagsList" class="custom-tags"></div>
+      </section>
+
+      <section class="card">
+        <div class="section-title">AI Analysis</div>
+        <div class="ai-controls">
+          <input id="geminiApiKey" type="password" placeholder="Gemini API key" />
+          <button id="saveGeminiKey" class="ghost">Save key</button>
+          <button id="runAiAnalysis" class="primary">Analyze weak areas</button>
+        </div>
+        <div id="aiStatus" class="helper-text"></div>
+        <div id="aiOutput" class="ai-output">No analysis yet.</div>
+      </section>
+
+      <section class="card">
+        <div class="section-title">Findings</div>
+        <div id="findingsList" class="findings"></div>
+      </section>
+
+      <section class="card">
+        <div class="section-title">Entries (Editable)</div>
+        <div id="entriesList" class="entries"></div>
+      </section>
+    </div>
+
+    <script src="storage.js"></script>
+    <script src="dashboard.js"></script>
+  </body>
+</html>

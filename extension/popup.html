@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PracticePocket</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header>
+        <div>
+          <div class="title">PracticePocket</div>
+          <div class="subtitle">Capture the problem, your solution, and the gap.</div>
+        </div>
+        <span id="platform" class="pill">Platform: -</span>
+      </header>
+
+      <section class="card">
+        <label>
+          URL
+          <input id="url" type="text" readonly />
+        </label>
+        <label>
+          Title
+          <input id="title" type="text" placeholder="Problem title" />
+        </label>
+        <button id="refreshTab" class="ghost">Refresh from current tab</button>
+      </section>
+
+      <section class="card">
+        <label>
+          Tags (comma-separated)
+          <input id="tags" list="customTagsList" type="text" placeholder="dp, graphs, math" />
+          <datalist id="customTagsList"></datalist>
+        </label>
+        <label>
+          Time spent (minutes)
+          <input id="time" type="number" min="0" step="1" placeholder="45" />
+        </label>
+        <label>
+          Solution snippet
+          <textarea id="solution" rows="5" placeholder="Paste your key idea or code snippet"></textarea>
+        </label>
+      </section>
+
+      <section class="card">
+        <label>
+          What was the issue?
+          <textarea id="issue" rows="3" placeholder="Where did you get stuck?"></textarea>
+        </label>
+        <label>
+          What should you practice next?
+          <input id="nextStep" type="text" placeholder="Example: shortest path basics" />
+        </label>
+      </section>
+
+      <div class="actions">
+        <button id="save" class="primary">Save entry</button>
+        <button id="openDashboard" class="ghost">Open dashboard</button>
+      </div>
+
+      <div id="status" class="status"></div>
+    </div>
+
+    <script src="storage.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
